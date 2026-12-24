@@ -3,7 +3,7 @@ import React from 'react'
 function CTA() {
     return (
         <div>
-            <section className="bg-sky-200 py-12 px-7  rounded-lg w-200 mx-60 my-5">
+            <section className="bg-sky-200 py-12 px-7  rounded-lg w-230 mx-85 my-5">
                 <div className="text-center">
                     <p className=" text-blue-950 font-bold">pret poure le prochen sprint ?</p><br />
                     <h1 className="text-4xl font-bold">Constroisez votre promier</h1><br />
